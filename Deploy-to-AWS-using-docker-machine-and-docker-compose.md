@@ -20,7 +20,8 @@ Please follow this steps:
 
 1. docker-machine create -d amazonec2 --amazonec2-vpc-id <your-vpc-id> stockreader
 1. docker-machine env stockreader
-1. eval $(docker-machine env stockreader) (From now on all docker, docker-machine and docker-compose will point to the AWS EC2 instance)
+1. eval $(docker-machine env stockreader)<br>
+   **(From now on all docker, docker-machine and docker-compose commands will point to the AWS EC2 instance)**
 1. git clone https://github.com/julianespinel/stockreader.git (clone the project in your localhost)
 1. cd stockreader
 1. docker-compose build
