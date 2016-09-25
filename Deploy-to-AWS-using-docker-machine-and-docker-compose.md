@@ -34,6 +34,7 @@ Please follow this steps:
 1. Go to your [AWS EC2](https://console.aws.amazon.com/ec2)
 1. Click on the "running instances" link
 1. Copy the public IP of the stockreader instance
+1. Check the security group applied to the instance allows inbound TCP traffic to the port 5000
 1. On your browser go to:<br>
    `http://<stockreader-instance-public-ip>:5000/stockreader/admin/ping`
 
