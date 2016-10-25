@@ -12,6 +12,7 @@ This instance is responsible for handling three services:
 1.1. Stockreader API: http://54.166.202.203:5000/stockreader/admin/ping <br>
 1.2. MongoDB<br>
 1.3. InfluxDB: http://54.166.202.203:8083 <br>
+1.4. Grafana: http://54.166.202.203:3000/dashboard/db/stockreader <br>
 
 ## 2. Ops
 
