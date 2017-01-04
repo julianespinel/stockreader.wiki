@@ -18,7 +18,7 @@ Please follow this steps:
 
 Please write this commands in your terminal:
 
-1. `docker-machine create -d amazonec2 --amazonec2-vpc-id <your-vpc-id> stockreader`
+1. `docker-machine create -d amazonec2 --amazonec2-vpc-id <your-vpc-id> --amazonec2-ami ami-b7a114d7 stockreader`
 1. `docker-machine env stockreader`
 1. `eval $(docker-machine env stockreader)`<br>
    **(From now on all docker, docker-machine and docker-compose commands will point to the AWS EC2 instance)**
